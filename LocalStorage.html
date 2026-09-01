@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    function saveData() {
+        localStorage.setItem("name","Akash")
+        localStorage.setItem("mobile",8184846514)
+        sessionStorage.getItem("name", "Akash")
+        document.getElementById("myans").innerHTML= "Data Saved"
+    }
+
+    function getData() {
+        var a = localStorage.getItem("name")
+        if (a == null) {
+            document.getElementById("Myans").innerHTML = "No Data"
+        } else {
+            document.getElementById("myans").innerHTML = "Data is" + a
+        }   
+    }
+
+    function removeData() {
+        localStorage.removeItem("name")
+        document.getElementById("myans").innerHTML  = "Data Resolved"
+    }
+    function removeAllData() {
+        localStorage.clear() 
+        document.getElementById("myans").innerHTML = "All Data Cleared"
+    }
+</script>
+<body>
+    <p id="myans"></p>
+    <input type="button" onclick="savedata()" value="Save" />
+    <input type="button" onclick="getdata()" value="Get" />
+    <input type="button" onclick="removedata()" value="Remove" />
+
+    <input type="button" onclick="removeAlldata()" value="Remove All" />
+</body>
+</html>

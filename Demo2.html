@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+        var myobj = {
+            name: "John",
+            age: 30,
+            city: "New York",
+            email: "john@example.com"
+        }
+        document.write(myobj['name'])
+        document.write(myobj.name)
+
+        myobj.name = "Peter Parker"
+        document.write(myobj.name)
+        myobj.area = "New York"
+        document.write(myobj.area)
+
+        delete myobj.mobile
+        document.write(myobj.mobile)
+         
+         for(i in myobj){
+            document.write("</br>Key is: " + i + " and Value is: " + myobj[i])
+         }
+</script>
+<body>
+    
+</body>
+</html>
